@@ -243,7 +243,7 @@ const PRODUCTOS = {
   },
   hydra: {
     n: 'HYDRA TRAIN', img: 'img/hydra.webp',
-    url: TIENDA + '/special-athlete-edition/9144-hydra-train.html',
+    url: TIENDA + '/hidratacion/9144-hydra-train.html',
     comp: 'Bebida para tomar durante el entreno con agua de coco, minerales y alanil-glutamina.',
     claim: '',
   },
@@ -261,7 +261,7 @@ const PRODUCTOS = {
   },
   vitc: {
     n: 'VITAMIN C 1000 mg', img: 'img/vitc.webp',
-    url: TIENDA + '/vitaminas-y-minerales/2898-vitamin-c-1000mg-8435569301077.html',
+    url: TIENDA + '/vitamina-c/2898-vitamin-c-1000mg-8435569301077.html',
     comp: 'Vitamina C pura, 1000 mg por cápsula.',
     claim: 'La vitamina C contribuye a mantener el funcionamiento normal del sistema inmunitario durante el ejercicio físico intenso y después de este. El efecto beneficioso se obtiene con una ingesta diaria de 200 mg además de la ingesta diaria recomendada.',
   },
@@ -269,8 +269,8 @@ const PRODUCTOS = {
 
 const GUIAS = [
   { n: 'Guía de entrenamiento híbrido', url: TIENDA + '/inicio/9273-ebook-guia-de-entrenamiento-hibrido.html' },
-  { n: 'Guía para optimizar la ganancia de masa muscular', url: TIENDA + '/seminarios/9175-ebook-guia-para-optimizar-la-ganancia-de-masa-muscular.html' },
-  { n: 'Guía de entrenamiento', url: TIENDA + '/seminarios/8965-ebook-guia-de-entrenamiento.html' },
+  { n: 'Guía para optimizar la ganancia de masa muscular', url: TIENDA + '/ebooks/9175-ebook-guia-para-optimizar-la-ganancia-de-masa-muscular.html' },
+  { n: 'Guía de entrenamiento', url: TIENDA + '/ebooks/8965-ebook-guia-de-entrenamiento.html' },
 ];
 
 const AVISO_LEGAL = 'Los complementos alimenticios no deben utilizarse como sustitutos de una dieta variada y equilibrada y de un estilo de vida saludable. No superar la dosis diaria recomendada. Información general para adultos sanos: para una pauta personalizada consulta a un dietista-nutricionista o a tu médico. Revisa alérgenos y trazas en la etiqueta.';
